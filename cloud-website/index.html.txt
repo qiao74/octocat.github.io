@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>天空与我们之间</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: linear-gradient(to bottom, #87CEEB, #E0F6FF);
+      min-height: 100vh;
+      font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #2c3e50;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+    }
+    header h1 {
+      font-size: 2.4rem;
+      font-weight: 300;
+      letter-spacing: 4px;
+      color: #fff;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .cloud-section {
+      max-width: 900px;
+      margin: 0 auto 50px;
+      padding: 0 20px;
+    }
+    .cloud-section h2 {
+      font-size: 1.4rem;
+      font-weight: 400;
+      margin-bottom: 16px;
+      padding-left: 12px;
+      border-left: 3px solid #fff;
+      color: #fff;
+    }
+    .card {
+      background: rgba(255,255,255,0.75);
+      backdrop-filter: blur(8px);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .card img {
+      width: 180px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+    .card p {
+      line-height: 1.8;
+      font-size: 0.95rem;
+    }
+    @media (max-width: 600px) {
+      .card { flex-direction: column; }
+      .card img { width: 100%; height: 160px; }
+      header h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>天空与我们之间</h1>
+  </header>
+
+ <!-- 高云族板块开始 -->
+<section class="cloud-section">
+  <h2>☁️ 高云族</h2>
+
+  <!-- 卡片 1：毛卷云 -->
+  <div class="card">
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\maojuancloud_jpg.webp" alt="毛卷云">
+    <div class="card-text">
+      <h3>① 毛卷云</h3>
+      <p>纤细分散的云，呈丝条、羽毛、马尾状。</p>
+      <p>有时即使聚合成较长并具一定宽度的丝条，但整个丝缕结构和柔丝般的光泽仍十分明显。</p>
+    </div>
+  </div>
+
+  <!-- 卡片 2：密卷云 -->
+  <div class="card">
+    <!-- mao_juan_cloud_jpg -->
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\mijuanyun.webp"alt="密卷云">
+    <div class="card-text">
+      <h3>② 密卷云</h3>
+      <p>较厚的、成片的卷云，中部有时有暗影，但边缘部分卷云的特征仍很明显。</p>
+    </div>
+  </div>
+
+<!-- 卡片 3：钩卷云 -->
+  <div class="card">
+    <!-- mao_juan_cloud_jpg -->
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\goujuanyun.webp" alt="钩卷云">
+    <div class="card-text">
+      <h3>③ 钩卷云</h3>
+      <p>形状好象逗点符号，云丝向上的一头有小簇或小钩。</p>
+    </div>
+  </div>
+
+<!-- 卡片 4：伪卷云 -->
+  <div class="card">
+    <!-- mao_juan_cloud_jpg -->
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\weijuanyun.webp" alt="伪卷云">
+    <div class="card-text">
+      <h3>④ 伪卷云</h3>
+      <p>由鬃积雨云顶部脱离母体而成。云体较大而厚密，有时似砧状。</p>
+    </div>
+  </div>
+
+<!-- 卡片 5：卷积云 -->
+  <div class="card">
+    <!-- mao_juan_cloud_jpg -->
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\juanjiyun.webp" alt="卷积云">
+    <div class="card-text">
+      <h3>⑤ 卷积云</h3>
+      <p>似鳞片或球状细小云块组成的云片或云层，常排列成行或成群，很象轻风吹过水面所引起的小波纹。白色无暗影，有柔丝般光泽。卷积云可由卷云、卷层云演变而成。有时高积云也可演变为卷积云。</p>
+    </div>
+  </div>
+
+<!-- 卡片 6：卷层云 -->
+  <div class="card">
+    <!-- mao_juan_cloud_jpg -->
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\juancengyun.webp" alt="卷层云">
+    <div class="card-text">
+      <h3>⑥ 卷层云</h3>
+      <p>白色透明的云幕，日、月透过云幕时轮廓分明，地物有影，常有晕环。有时云的组织薄得几乎看不出来，只使天空呈乳白色；有时丝缕结构隐约可辨，好象乱丝一般。我国北方和西部高原地区，冬季卷层云可以有少量降雪。</p>
+    </div>
+  </div>
+
+</section>
+<!-- 高云族板块结束 -->
+
+  <!-- 中云族板块开始 -->
+<section class="cloud-section">
+  <h2>☁️ 中云族</h2>
+
+  <!-- 卡片 1：透光高积云 -->
+  <div class="card">
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\touguanggaojiyun.webp"alt="透光高积云">
+    <div class="card-text">
+      <h3>① 透光高积云</h3>
+      <p>纤细分散的云，呈丝条、羽毛、马尾状。</p>
+      <p>形似鱼鳞的白云，是强冷空气到来时出现的一种云层，预示着天气状况不稳定。透光高积云云块较薄，呈白色，常成一个或两个方向整齐地排列，云块之间有明显的缝隙，即使无缝隙云块边缘也较明亮。“天现鱼鳞云，不雨风也颠”，透光高积云如果变化不大，预示着晴天。如果高积云厚度继续增厚，并逐渐融合成层，则显示天气将有变化，甚至会出现降水。</p>
+    </div>
+  </div>
+
+  <!-- 卡片 2：蔽光高积云 -->
+  <div class="card">
+    <!-- mao_juan_cloud_jpg -->
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\biguanggaojiyun.webp"alt="蔽光高积云">
+    <div class="card-text">
+      <h3>② 蔽光高积云</h3>
+      <p>由连续的高积云组成，呈暗灰色，大部分云层都没有什么间隙，云块深暗而不规则，一般难以分辨日、月的位置。如果蔽光高积云比较稳定很少变化或很快消失，则未来天气不会有明显的变化；若持续时间长，厚度增厚，变化多端，则一般会带来降水。</p>
+    </div>
+  </div>
+
+<!-- 卡片 3：荚状高积云 -->
+  <div class="card">
+    <!-- mao_juan_cloud_jpg -->
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\jiazhuanggaojiyun.webp" alt="荚状高积云">
+    <div class="card-text">
+      <h3>③ 荚状高积云</h3>
+      <p>云块呈白色透镜或豆荚状，中间厚边缘薄且轮廓分明，常由多个云体连成云片，属波状云类型。其形成与地形作用密切相关，当稳定气流越过山脉或高地时被迫抬升，空气中的水汽遇冷凝结形成驻波状云层，云体边缘因下沉气流蒸发而呈现薄边特征。荚状高积云对天气具有很好的指示性，比如农谚中常说的“天上瓦片云，地上晒死人”、“天上鱼荚，找水泡茶”等形象的比喻来表明荚状高积云对天气演变的指示意义。</p>
+    </div>
+  </div>
+
+<!-- 卡片 4：絮状高积云 -->
+  <div class="card">
+    <!-- mao_juan_cloud_jpg -->
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\xuzhuanggaojiyun.webp" alt="卷积云">
+    <div class="card-text">
+      <h3>④ 卷积云</h3>
+      <p>云块大小不一，厚薄不均，有如破棉絮团簇，云体结构一般较松散，呈白色。特别是较低的絮状高积云，有时像处于消散状态的积云性高积云。并且，絮状高积云对于降水及大风、暴雨等灾害性天气，具有较好的指示性。</p>
+    </div>
+  </div>
+
+<!-- 卡片 5：积云性高积云 -->
+  <div class="card">
+    <!-- mao_juan_cloud_jpg -->
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\jiyunxing.webp" alt="积云性高积云">
+    <div class="card-text">
+      <h3>⑤ 积云性高积云</h3>
+      <p>在初生成的阶段，类似蔽光高积云。云块大小不一致，云底较平呈灰色，顶部仍向上凸起，排列不很整齐，外形略有积云特征，是由衰退的积云或积雨云扩展而成，透过云隙可见天空。一般预示天气逐渐趋于稳定。</p>
+    </div>
+  </div>
+
+<!-- 卡片 6：透光高层云 -->
+  <div class="card">
+    <!-- mao_juan_cloud_jpg -->
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\touguanggaoceng.webp" alt="透光高层云">
+    <div class="card-text">
+      <h3>⑥ 透光高层云</h3>
+      <p>厚度稍薄的高层云，或由卷层云加厚而成，呈灰白色均匀的云幕，隔着云幕看太阳，如隔一层毛玻璃，仅能模糊判定其位置，地物无影。</p>
+    </div>
+  </div>
+
+<!-- 卡片 7：蔽光高层云 -->
+  <div class="card">
+    <!-- mao_juan_cloud_jpg -->
+    <img src="C:\Users\艺涵\Desktop\cloud-website\images\biguanggaoceng.jpg" alt="蔽光高层云">
+    <div class="card-text">
+      <h3>⑦ 蔽光高层云</h3>
+      <p>比较均匀，顶部不平，云底呈灰色或深灰色，底部可观测到明暗相间的条纹结构，由于云层很厚，在地面观测不到太阳和月亮，常有雨、雪幡或降水相伴出现。</p>
+    </div>
+  </div>
+
+</section>
+<!-- 中云族板块结束 -->
+
+
+  <section class="cloud-section">
+    <h2>☁️ 低云族</h2>
+    <div class="card">
+      <img src="your-low-cloud.jpg" alt="低云">
+      <p>层云、积雨云，低到仿佛伸手可触。写下那些被云层压得很近的时刻。</p>
+    </div>
+  </section>
+</body>
+</html>
